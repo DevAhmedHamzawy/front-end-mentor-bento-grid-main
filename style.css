@@ -14,20 +14,26 @@ img {
 }
 
 .grid {
-  width: 1200px;
+  width: 1300px;
   display: grid;
   grid-template-columns: repeat(4, 300px);
+  gap: 20px 20px;
   margin: 10px auto;
+}
+
+.grid div {
+  overflow: hidden;
+  border-radius: 10px;
 }
 
 .grid div:first-child {
   padding: 50px;
-  font-size: 26px;
+  font-size: 20px;
   font-weight: 700;
   line-height: 1;
   letter-spacing: -1px;
   background-color: hsl(39, 100%, 90%);
-  height: 767px;
+  height: 430px;
 }
 
 .grid div:first-child h1 span {
@@ -35,16 +41,23 @@ img {
 }
 
 .grid div:first-child img {
-  padding-top: 50px;
+  padding-top: 30px;
   width: 200px;
 }
 
 .grid div:nth-child(2) {
-  padding: 50px;
+  padding: 60px 14px;
   color: #fff;
   text-align: center;
   background-color: hsl(256, 67%, 59%);
   grid-column: 2 / 4;
+  height: 326px;
+}
+
+.grid div:nth-child(2) h1 {
+  font-size: 60px;
+  font-weight: 500;
+  line-height: 1;
 }
 
 .grid div:nth-child(2) h1 span {
@@ -52,19 +65,35 @@ img {
 }
 
 .grid div:nth-child(2) img {
+  width: 200px;
   padding-top: 20px;
 }
 
+.grid div:nth-child(2) p {
+  font-size: 20px;
+  color: #b69cf1;
+}
+
 .grid div:nth-child(3) {
-  font-size: 25px;
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: -1px;
+  height: 639px;
   padding: 30px;
   background-color: hsl(256, 67%, 90%);
-  overflow: hidden;
   grid-column: 4;
   grid-row: 1 / 3;
+}
+
+.grid div:nth-child(3) h2 {
+  font-size: 35px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+.grid div:nth-child(3) p {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -1px;
 }
 
 .grid div:nth-child(3) img {
@@ -75,38 +104,83 @@ img {
 }
 
 .grid div:nth-child(4) {
-  padding: 10px;
+  padding: 30px;
   background-color: hsl(39, 100%, 71%);
-  height: 767px;
+  height: 490px;
+}
+
+.grid div:nth-child(4) h1 {
+  font-size: 45px;
+  font-weight: 600;
+  line-height: 0.9;
+  letter-spacing: -1;
+}
+
+.grid div:nth-child(4) img {
+  max-width: none;
+  width: 106%;
+  padding-top: 50px;
 }
 
 .grid div:nth-child(5) {
   background-color: #fff;
+  height: 279px;
+  padding: 24px;
 }
 
 .grid div:nth-child(5) img {
   max-width: none;
-  width: 412px;
+  width: 378px;
+}
+
+.grid div:nth-child(5) h1 {
+  font-size: 35px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -1;
 }
 
 .grid div:nth-child(6) {
   padding: 20px;
   background-color: hsl(39, 100%, 71%);
+  height: 279px;
+}
+
+.grid div:nth-child(6) h1 {
+  font-size: 35px;
+  line-height: 1;
+  letter-spacing: -1;
+}
+
+.grid div:nth-child(6) img {
+  margin-top: 10px;
+}
+
+.grid div:nth-child(5),
+.grid div:nth-child(6) {
+  margin-top: -35%;
 }
 
 .grid div:nth-child(7) {
   padding: 20px;
   background-color: #fff;
   grid-column: 2;
+  height: 292px;
+  margin-top: -104%;
 }
 
 .grid div:nth-child(7) h1 {
-  font-size: 80px;
+  font-size: 70px;
   font-weight: 500;
 }
 
+.grid div:nth-child(7) p {
+  font-size: 20px;
+  font-weight: 600;
+}
+
 .grid div:nth-child(7) img {
-  width: 230px;
+  width: 205px;
   padding-top: 40px;
 }
 
@@ -114,11 +188,21 @@ img {
   background-color: hsl(256, 67%, 59%);
   color: #fff;
   display: flex;
+  align-items: center;
   grid-column: 3 / 5;
+  margin-top: -311px;
+  height: 290px;
+  padding: 30px;
 }
+
+.grid div:nth-child(8) p {
+  font-size: 40px;
+  font-weight: 450;
+  line-height: 1;
+}
+
 .grid div:nth-child(8) img {
-  width: 300px;
-  height: 300px;
+  width: 50%;
 }
 
 .attribution {
